@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MedDeviceMonitor", "MedDeviceMonitor\MedDeviceMonitor.csproj", "{64B76762-B5A2-43C3-9932-10265CD11C4D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MedDeviceMonitor.Tests", "MedDeviceMonitor.Tests\MedDeviceMonitor.Tests.csproj", "{705E2F97-4854-42E7-BC4F-046D777ECBB0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MedDeviceMonitor.Console", "MedDeviceMonitor.Console\MedDeviceMonitor.Console.csproj", "{01FB638C-C814-42F7-A6F5-F51CCABD1293}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{64B76762-B5A2-43C3-9932-10265CD11C4D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{64B76762-B5A2-43C3-9932-10265CD11C4D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{64B76762-B5A2-43C3-9932-10265CD11C4D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{64B76762-B5A2-43C3-9932-10265CD11C4D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{705E2F97-4854-42E7-BC4F-046D777ECBB0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{705E2F97-4854-42E7-BC4F-046D777ECBB0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{705E2F97-4854-42E7-BC4F-046D777ECBB0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{705E2F97-4854-42E7-BC4F-046D777ECBB0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{01FB638C-C814-42F7-A6F5-F51CCABD1293}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{01FB638C-C814-42F7-A6F5-F51CCABD1293}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{01FB638C-C814-42F7-A6F5-F51CCABD1293}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{01FB638C-C814-42F7-A6F5-F51CCABD1293}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
